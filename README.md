@@ -27,6 +27,7 @@
   <img src="https://img.shields.io/badge/MATLAB-245783?style=flat-square" alt="MATLAB">
   <img src="https://img.shields.io/badge/Simulink-884717?style=flat-square" alt="Simulink">
   <img src="https://img.shields.io/badge/Arduino-006b70?style=flat-square&amp;logo=arduino&amp;logoColor=white" alt="Arduino">
+  <img src="https://img.shields.io/badge/Python-306998?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
 </p>
 
 ## Selected work

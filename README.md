@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Chioma Jacinta Ukachukwu</h1>
-  <p>Research Assistant at UNN | Electrical Engineering | Power electronics, control and embedded systems</p>
+  <p>Research Assistant | Electrical Engineering | Power electronics, control and embedded systems</p>
   <p>
     <a href="https://github.com/chiomacinta?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-24292f?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Chioma’s GitHub repositories"></a>
   </p>

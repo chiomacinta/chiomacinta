@@ -14,8 +14,11 @@
       <sub>PWM switching illustration</sub>
     </td>
     <td width="58%" valign="top">
-      <p>I’m a Research Assistant at the University of Nigeria, Nsukka. I’m drawn to engineering questions that show up when circuits meet real loads, from how a device switches to how an inverter handles a demanding startup.</p>
-      <p>My current research direction is simulation-based power electronics in MATLAB and Simulink. I’m interested in risks such as inverter trips during motor startup, using public data, comparisons with established baselines, and workflows others can reproduce.</p>
+      <p><strong>Research focus</strong><br>
+      Power electronics and energy management · Embedded systems and instrumentation · Control and automation</p>
+      <p>My interests centre on how power conversion, sensing, and feedback control affect the performance of electrical and mechatronic systems. This includes converter operation, energy management, embedded monitoring, and system response under changing operating conditions.</p>
+      <p><strong>Current direction</strong></p>
+      <p>I am building on my work in electronic switching and sensor-based systems to study the modelling, monitoring, and control of energy and automated systems. My approach draws on circuit analysis, programming, simulation, and data analysis, depending on the research question.</p>
     </td>
   </tr>
 </table>
